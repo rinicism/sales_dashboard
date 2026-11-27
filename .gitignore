@@ -1,0 +1,18 @@
+# Git에 올리지 않을 파일 목록
+
+# macOS가 자동으로 만드는 폴더 정보 파일
+.DS_Store
+
+# Python이 실행할 때 자동으로 만드는 임시 파일
+__pycache__/
+*.pyc
+
+# 가상환경 폴더 (사용하는 경우)
+.venv/
+venv/
+
+# 비밀번호·API 키 등을 넣는 Streamlit 비밀 설정 파일 (절대 올리면 안 됨)
+.streamlit/secrets.toml
+
+# Claude Code 개인 설정
+.claude/settings.local.json
